@@ -1,6 +1,6 @@
 # RL Games: Implementing Robust Reinforcement Learning Models to apply on Complex games like Minecraft
 
-A comprehensive collection of Deep Reinforcement Learning algorithms implemented from scratch and applied to various OpenAI Gymnasium environments as part of my tenure as Research Team Member of Artificial Intillegence Club (A.I. Club) at Indian Institute of Technology Madras (IIT Madras)
+A comprehensive collection of Deep Reinforcement Learning algorithms implemented from scratch and applied to various OpenAI Gymnasium environments as part of my tenure as Research Team Member of Artificial Intelligence Club (A.I. Club) at Indian Institute of Technology Madras (IIT Madras)
 
 ## Project Overview
 
